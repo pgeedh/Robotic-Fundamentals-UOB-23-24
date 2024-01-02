@@ -16,7 +16,7 @@ Mathematical prerequisites: Students taking this course are expected to have som
 Some experience programming with MATLAB or Octave is recommended (we will use MATLAB in this course.) MATLAB will require the use of a 64-bit computer.
 You need to have Matlab installed if you want to run the programs on your machine with the appropriate libraries installed. The data used specifically for this course are not included but any similar data should work fine.
 
-Modules
+<h1>Modules</h1>
 DH Parameters: Application of Denavit-Hartenberg parameters for robot arm geometry description.
 Forward Kinematics: Derivation of end-effector position and orientation from joint parameters.
 Inverse Kinematics: Calculation of joint configurations for desired end-effector positioning.
