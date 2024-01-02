@@ -17,12 +17,12 @@ Some experience programming with MATLAB or Octave is recommended (we will use MA
 You need to have Matlab installed if you want to run the programs on your machine with the appropriate libraries installed. The data used specifically for this course are not included but any similar data should work fine.
 
 <h1>Modules</h1>
-DH Parameters: Application of Denavit-Hartenberg parameters for robot arm geometry description.
-Forward Kinematics: Derivation of end-effector position and orientation from joint parameters.
-Inverse Kinematics: Calculation of joint configurations for desired end-effector positioning.
-Trajectory Planning: Techniques for path planning of the end-effector over time.
-Obstacle Avoidance: Strategies for navigating around obstacles in trajectory paths.
-Planner Robot: Integration of kinematics, planning, and environmental interaction in robotic motion planning.
+DH Parameters: Application of Denavit-Hartenberg parameters for robot arm geometry description. \n
+Forward Kinematics: Derivation of end-effector position and orientation from joint parameters.\n
+Inverse Kinematics: Calculation of joint configurations for desired end-effector positioning.\n
+Trajectory Planning: Techniques for path planning of the end-effector over time. \n
+Obstacle Avoidance: Strategies for navigating around obstacles in trajectory paths.\n
+Planner Robot: Integration of kinematics, planning, and environmental interaction in robotic motion planning. \ n
 
 <h1>Authors</h1>
 <h4>Pruthvi Omkar Geedh</h4>
