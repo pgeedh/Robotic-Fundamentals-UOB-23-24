@@ -1,11 +1,13 @@
-<h1>Coursera Robotics Specialization- Estimation and Learning</h1>
+<h1>Robotic Fundamentals: Serial and Parallel Robot Kinematics Coursework</h1>
 <h4>Instructor</h4> 
-<h5>Prof. Daniel Lee</h5>Professor of Electrical and Systems Engineering
+<h5>Prof. Aghil Jafari</h5>Professor of Univeristy Of West England
 
-This repository contains the solutions from all the programming assignements and quiz in this Coursera Course.
+This repository contains the solutions from coursework assignements.
 
 <h1>About This Course</h1>
-How can robots determine their state and properties of the surrounding environment from noisy sensor measurements in time?  In this module you will learn how to get robots to incorporate uncertainty into estimating and learning from a dynamic and changing world. Specific topics that will be covered include probabilistic generative models, Bayesian filtering for localization and mapping.
+
+
+This repository contains my completed assignments for the "Robotic Fundamentals: Serial and Parallel Robot Kinematics" coursework, part of the "Robotic Fundamentals" module. The coursework involves simulated experiments using series and parallel manipulators. Key tasks include deriving forward kinematics using the DH representation for the Lynxmotion arm, analyzing robot workspaces, formulating inverse kinematics models, and planning tasks using MATLAB. The repository showcases my skills in robot kinematics, MATLAB programming, and trajectory implementation. This work is crucial for understanding robotic movements and is a significant part of my academic pursuit in robotics.
 
 <h1>Mathematical Prerequisites</h1>
 Mathematical prerequisites: Students taking this course are expected to have some familiarity with linear algebra, single variable calculus, and differential equations.
@@ -16,21 +18,12 @@ You need to have Matlab installed if you want to run the programs on your machin
 
 Modules are divided into:
 
-* [Robotics: Estimation and Learning](https://github.com/smit585/Upenn-Robotics/tree/master/Robotics%20and%20Estimation)
-    * Introduction to MATLAB and tools to sample from Single or Multivariate Gaussians. Week 1 Assignment required to Estimate and Target the Color in Dataset
-<p align="center">
-  <img width="200" height="200" src="https://raw.githubusercontent.com/smit585/Upenn-Robotics/master/Robotics%20and%20Estimation/Week%201/DemoImages/DemoGIFWeek1.gif">
-</p>
-    * Introduced to Kalman Filter and Maximum-A-Posterior Estimation. Week 2 Assignment required to track the ball in 2D space
-    *  Week 3 introduces us to Mapping and crucial aspects of Localization. In Week 3 Assignment, we build an Occupancy Grid Map, that reads the Lidar Data off a Bot and using log loss data, designates certaininty to a discretized map. Darker the map -> Higher the Certainity of Free space.
-    <p align="center">
-  <img width="400" height="300" src="https://raw.githubusercontent.com/smit585/Upenn-Robotics/master/Robotics%20and%20Estimation/Week%203/DemoImages/Week3Demo.gif">
-</p>
-    * The final week wraps up the course by discussing about Particle filtering, a modified version of Unscented Kalman Filter. The Capstone project requires usage of Particle Filter to estimate the best Pose of Robot in accordance to the correlation of Lidar and Groundtruth Map Data. 
-<p align="center">
-  <img width="400" height="300" src="https://github.com/smit585/Upenn-Robotics/blob/master/Robotics%20and%20Estimation/Week%204/DemoImages/DemoWeek4.gif?raw=true">
-<p align="center">
-  <img width="400" height="300" src="https://raw.githubusercontent.com/smit585/Upenn-Robotics/master/Robotics%20and%20Estimation/Week%204/DemoImages/Final%20Image.png">
+DH Parameters: Focused on understanding and applying Denavit-Hartenberg parameters to describe robot arm geometry.
+Forward Kinematics: Involves deriving equations to calculate the position and orientation of the robot's end-effector based on joint parameters.
+Inverse Kinematics: Centers on computing joint configurations to achieve a desired position and orientation of the end-effector.
+Trajectory Planning: Teaches methods to plan the path of the robot's end-effector through space over time.
+Obstacle Avoidance: Covers techniques for navigating around obstacles while following a planned trajectory.
+Planner Robot: Integrates previous concepts into comprehensive robotic planning, including motion planning and environmental interaction.
 
 <h1>Authors</h1>
 <h4>Pruthvi Omkar Geedh</h4>
