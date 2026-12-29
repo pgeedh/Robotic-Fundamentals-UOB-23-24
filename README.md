@@ -49,3 +49,5 @@ This repository is for learning and reference. Do not copy any of it into assess
 ## Licence
 
 [MIT](LICENSE)
+
+> **Note on academic integrity:** the MIT licence allows reuse with the copyright notice, but it does not permit academic misconduct. Do not submit anything from this repository as your own assessed work. Cite what you use and follow your university's rules. The licence does not cover the assessment brief or the University of Bristol name and logo.
