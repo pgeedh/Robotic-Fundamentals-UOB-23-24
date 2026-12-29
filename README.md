@@ -1,29 +1,47 @@
-<h1>Robotic Fundamentals: Serial and Parallel Robot Kinematics Coursework</h1>
-<h4>Instructor</h4> 
-<h5>Prof. Aghil Jafari</h5>Professor of Univeristy Of West England
+<div align="center">
 
-This repository contains the solutions from coursework assignements.
+<img src="assets/banner.svg" width="100%" alt="University of Bristol: Robotic Fundamentals, Prof. Aghil Jafari, MSc Robotics 2023-2024"/>
 
-<h1>About This Course</h1>
+# Robotic Fundamentals: Serial and Parallel Robot Kinematics
 
+![MSc Robotics](https://img.shields.io/badge/MSc_Robotics-2023--2024-0A0A0A?style=for-the-badge)
+![Robot Kinematics](https://img.shields.io/badge/Robot_Kinematics-B01C2E?style=for-the-badge)
+![Inverse Kinematics](https://img.shields.io/badge/Inverse_Kinematics-6D28D9?style=for-the-badge)
+![Trajectory Planning](https://img.shields.io/badge/Trajectory_Planning-0072F5?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
 
-This repository contains my completed assignments for the "Robotic Fundamentals: Serial and Parallel Robot Kinematics" coursework, part of the "Robotic Fundamentals" module. The coursework involves simulated experiments using series and parallel manipulators. Key tasks include deriving forward kinematics using the DH representation for the Lynxmotion arm, analyzing robot workspaces, formulating inverse kinematics models, and planning tasks using MATLAB. The repository showcases my skills in robot kinematics, MATLAB programming, and trajectory implementation. This work is crucial for understanding robotic movements and is a significant part of my academic pursuit in robotics.
+</div>
 
-<h1>Mathematical Prerequisites</h1>
-Mathematical prerequisites: Students taking this course are expected to have some familiarity with linear algebra, single variable calculus, and differential equations.
+Coursework for **Robotic Fundamentals** (UFMF4X-15-M), part of the MSc Robotics run by the **University of Bristol** and **UWE Bristol**, academic year 2023-2024.
 
-<h1>Programming Prerequisite</h1>
-Some experience programming with MATLAB or Octave is recommended (we will use MATLAB in this course.) MATLAB will require the use of a 64-bit computer.
-You need to have Matlab installed if you want to run the programs on your machine with the appropriate libraries installed. The data used specifically for this course are not included but any similar data should work fine.
+**Instructor:** Prof. Aghil Jafari, University of the West of England
 
-<h1>Modules</h1>
-- **DH Parameters**: Application of Denavit-Hartenberg parameters for robot arm geometry description.
-- **Forward Kinematics**: Derivation of end-effector position and orientation from joint parameters.
-- **Inverse Kinematics**: Calculation of joint configurations for desired end-effector positioning.
-- **Trajectory Planning**: Techniques for path planning of the end-effector over time.
-- **Obstacle Avoidance**: Strategies for navigating around obstacles in trajectory paths.
-- **Planner Robot**: Integration of kinematics, planning, and environmental interaction in robotic motion planning.
+## The coursework
 
-<h1>Authors</h1>
-<h4>Pruthvi Omkar Geedh</h4>
-This project is licensed under the MIT License - see the LICENSE.md file for details
+The [assessment brief](Assessment_description.pdf) covers:
+
+- **Serial arm (Lynxmotion):** DH forward kinematics, workspace analysis and analytical inverse kinematics
+- **Trajectories:** free motion, straight line and obstacle avoidance in MATLAB
+- **Parallel robot:** inverse kinematics and workspace of a planar needle-positioning robot
+- **Open topic:** an extension chosen by the student
+
+## About me
+
+I'm **Pruthvi Geedh**, a robotics and physical AI engineer in London. I studied MSc Robotics at the University of Bristol, lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community. I work on VLA models, world models, imitation learning, perception, SLAM and navigation.
+
+[![Website](https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=framer&logoColor=white)](https://pruthvigeedh.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pruthvigeedh)
+[![X](https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pgeedh99)
+[![Newsletter](https://img.shields.io/badge/Newsletter-0A0A0A?style=for-the-badge&logo=substack&logoColor=white)](https://pruthvigeedh.substack.com)
+
+## Note
+
+This is a personal student repository, not official University of Bristol or UWE Bristol material. The assessment brief belongs to its authors and is not covered by this repository's licence. Follow your university's academic integrity rules.
+
+## Tags
+
+`university-of-bristol` `uwe-bristol` `robotics` `robot-kinematics` `forward-kinematics` `inverse-kinematics` `dh-parameters` `trajectory-planning` `matlab` `msc`
+
+## Licence
+
+[MIT](LICENSE)
