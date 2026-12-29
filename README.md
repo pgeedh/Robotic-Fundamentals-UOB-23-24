@@ -25,6 +25,10 @@ The [assessment brief](Assessment_description.pdf) covers:
 - **Parallel robot:** inverse kinematics and workspace of a planar needle-positioning robot
 - **Open topic:** an extension chosen by the student
 
+## Notes
+
+[Study notes](NOTES.md): transforms, DH parameters, inverse kinematics, workspace, trajectories and parallel robots.
+
 ## About me
 
 I'm **Pruthvi Geedh**, a robotics and physical AI engineer in London. I studied MSc Robotics at the University of Bristol, lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community. I work on VLA models, world models, imitation learning, perception, SLAM and navigation.
