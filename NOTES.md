@@ -2,6 +2,8 @@
 
 Revision notes on the topics in the [assessment brief](Assessment_description.pdf). They cover general theory, not the coursework answers.
 
+> **Academic integrity:** these are general revision notes, written after the module with AI assistance. They are not official module material or a model answer. Do not copy them into assessed work; cite your sources and follow your university's rules.
+
 ## 1. Poses and transforms
 
 A pose is a rotation `R` (3x3) and a position `p` (3x1), combined in one homogeneous transform:
